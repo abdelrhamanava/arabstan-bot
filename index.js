@@ -16,4 +16,4 @@ client.on("messageCreate", async (message) => {
   }
 });
 
-client.login(process.env.MTQ5MTIwOTY4ODA2NTUxMTQ2NQ.GBCFvz.ZJ7U-sE3pFoDfioJy0VZy84TxhF3Iaye4sed0g);
+client.login(process.env.TOKEN);
